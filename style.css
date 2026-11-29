@@ -1,0 +1,91 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f7fc;
+    color: #333;
+    margin: 0;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #493b76;
+}
+
+.navbar-brand {
+    font-size: 24px;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #d8caff !important;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #6c5b9b, #a18cd1);
+    color: white;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* Section Headings */
+.section-title {
+    color: #493b76;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Announcement Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Events Section */
+.events-section {
+    background-color: #eeeaf8;
+}
+
+.event-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.event-card h4 {
+    color: #6c5b9b;
+}
+
+/* Footer */
+footer {
+    background-color: #493b76;
+}
+
+/* Mobile Styling */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+}
